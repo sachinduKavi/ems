@@ -1,0 +1,15 @@
+services:
+  sql-server:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sql-server
+    environment:
+      ACCEPT_EULA: 'Y'
+      MSSQL_SA_PASSWORD: 'E3iGb743:'
+      MSSQL_PID: 'Evaluation'
+    ports:
+      - '1435:1433'
+    volumes:
+      - ems_sql_data:/var/opt/mssql
+
+volumes:
+  ems_sql_data:

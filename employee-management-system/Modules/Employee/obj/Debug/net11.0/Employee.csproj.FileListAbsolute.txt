@@ -1,0 +1,15 @@
+E:\Projects\EMS\employee-management-system\Modules\Employee\bin\Debug\net11.0\Employee.deps.json
+E:\Projects\EMS\employee-management-system\Modules\Employee\bin\Debug\net11.0\Employee.dll
+E:\Projects\EMS\employee-management-system\Modules\Employee\bin\Debug\net11.0\Employee.pdb
+E:\Projects\EMS\employee-management-system\Modules\Employee\bin\Debug\net11.0\Shared.dll
+E:\Projects\EMS\employee-management-system\Modules\Employee\bin\Debug\net11.0\Shared.pdb
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.csproj.AssemblyReference.cache
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.AssemblyInfoInputs.cache
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.AssemblyInfo.cs
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.csproj.CoreCompileInputs.cache
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.csproj.Up2Date
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.dll
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\refint\Employee.dll
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\Employee.pdb
+E:\Projects\EMS\employee-management-system\Modules\Employee\obj\Debug\net11.0\ref\Employee.dll

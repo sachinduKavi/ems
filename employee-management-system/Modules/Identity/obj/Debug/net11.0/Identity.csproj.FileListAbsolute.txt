@@ -1,0 +1,15 @@
+E:\Projects\EMS\employee-management-system\Modules\Identity\bin\Debug\net11.0\Identity.deps.json
+E:\Projects\EMS\employee-management-system\Modules\Identity\bin\Debug\net11.0\Identity.dll
+E:\Projects\EMS\employee-management-system\Modules\Identity\bin\Debug\net11.0\Identity.pdb
+E:\Projects\EMS\employee-management-system\Modules\Identity\bin\Debug\net11.0\Shared.dll
+E:\Projects\EMS\employee-management-system\Modules\Identity\bin\Debug\net11.0\Shared.pdb
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.csproj.AssemblyReference.cache
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.GeneratedMSBuildEditorConfig.editorconfig
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.AssemblyInfoInputs.cache
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.AssemblyInfo.cs
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.csproj.CoreCompileInputs.cache
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.csproj.Up2Date
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.dll
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\refint\Identity.dll
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\Identity.pdb
+E:\Projects\EMS\employee-management-system\Modules\Identity\obj\Debug\net11.0\ref\Identity.dll

@@ -1,0 +1,351 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Projects\\EMS\\employee-management-system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|e:\\projects\\ems\\employee-management-system\\modules\\identity\\data\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|solutionrelative:modules\\identity\\data\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|e:\\projects\\ems\\employee-management-system\\modules\\identity\\models\\approle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|solutionrelative:modules\\identity\\models\\approle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|e:\\projects\\ems\\employee-management-system\\modules\\identity\\models\\appuserrolebridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|solutionrelative:modules\\identity\\models\\appuserrolebridge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|e:\\projects\\ems\\employee-management-system\\modules\\identity\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|solutionrelative:modules\\identity\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|e:\\projects\\ems\\employee-management-system\\modules\\identity\\identity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|solutionrelative:modules\\identity\\identity.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\projects\\ems\\employee-management-system\\bootstrapper\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\extensions\\mediatrextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\extensions\\mediatrextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\extensions\\carterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\extensions\\carterextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|e:\\projects\\ems\\employee-management-system\\bootstrapper\\api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0674D50D-C9F4-9730-B175-430F4DF2D113}|Bootstrapper\\API\\API.csproj|solutionrelative:bootstrapper\\api\\globalusings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|e:\\projects\\ems\\employee-management-system\\modules\\identity\\idenitymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14FCD4B3-87B6-4EBD-B76C-C206A0F2C11E}|Modules\\Identity\\Identity.csproj|solutionrelative:modules\\identity\\idenitymodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53E9F073-C6A3-412B-A18E-0D91EAC6BE4B}|Modules\\Employee\\Employee.csproj|e:\\projects\\ems\\employee-management-system\\modules\\employee\\employeemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53E9F073-C6A3-412B-A18E-0D91EAC6BE4B}|Modules\\Employee\\Employee.csproj|solutionrelative:modules\\employee\\employeemodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53E9F073-C6A3-412B-A18E-0D91EAC6BE4B}|Modules\\Employee\\Employee.csproj|e:\\projects\\ems\\employee-management-system\\modules\\employee\\employee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{53E9F073-C6A3-412B-A18E-0D91EAC6BE4B}|Modules\\Employee\\Employee.csproj|solutionrelative:modules\\employee\\employee.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\data\\ddd\\aggregrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\ddd\\aggregrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\data\\ddd\\iaggregrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\ddd\\iaggregrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\data\\ddd\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\ddd\\idomainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\data\\ddd\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\ddd\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|e:\\projects\\ems\\employee-management-system\\shared\\shared\\data\\ddd\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40EE0938-F52D-8934-C82A-22EC1C2343DF}|Shared\\Shared\\Shared.csproj|solutionrelative:shared\\shared\\data\\ddd\\ientity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{53E9F073-C6A3-412B-A18E-0D91EAC6BE4B}|Modules\\Employee\\Employee.csproj|e:\\projects\\ems\\employee-management-system\\modules\\employee\\data\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{53E9F073-C6A3-412B-A18E-0D91EAC6BE4B}|Modules\\Employee\\Employee.csproj|solutionrelative:modules\\employee\\data\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppUserRoleBridge.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Models\\AppUserRoleBridge.cs",
+              "RelativeDocumentMoniker": "Modules\\Identity\\Models\\AppUserRoleBridge.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Models\\AppUserRoleBridge.cs",
+              "RelativeToolTip": "Modules\\Identity\\Models\\AppUserRoleBridge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T03:44:51.772Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppRole.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Models\\AppRole.cs",
+              "RelativeDocumentMoniker": "Modules\\Identity\\Models\\AppRole.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Models\\AppRole.cs",
+              "RelativeToolTip": "Modules\\Identity\\Models\\AppRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T03:38:12.185Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "Modules\\Identity\\Models\\AppUser.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Models\\AppUser.cs",
+              "RelativeToolTip": "Modules\\Identity\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T03:35:52.641Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MediatRExtensions.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Extensions\\MediatRExtensions.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Extensions\\MediatRExtensions.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Extensions\\MediatRExtensions.cs",
+              "RelativeToolTip": "Shared\\Shared\\Extensions\\MediatRExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:18:43.194Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarterExtensions.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "RelativeToolTip": "Shared\\Shared\\Extensions\\CarterExtensions.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:10:21.632Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlobalUsings.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Bootstrapper\\API\\GlobalUsings.cs",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\GlobalUsings.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Bootstrapper\\API\\GlobalUsings.cs",
+              "RelativeToolTip": "Bootstrapper\\API\\GlobalUsings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:07:20.643Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IdenityModule.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\IdenityModule.cs",
+              "RelativeDocumentMoniker": "Modules\\Identity\\IdenityModule.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\IdenityModule.cs",
+              "RelativeToolTip": "Modules\\Identity\\IdenityModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T17:01:54.654Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IdentityDbContext.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Data\\IdentityDbContext.cs",
+              "RelativeDocumentMoniker": "Modules\\Identity\\Data\\IdentityDbContext.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Data\\IdentityDbContext.cs",
+              "RelativeToolTip": "Modules\\Identity\\Data\\IdentityDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:59:56.416Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Aggregrate.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\Aggregrate.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\DDD\\Aggregrate.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\Aggregrate.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\DDD\\Aggregrate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:59:14.26Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDomainEvent.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\IDomainEvent.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\DDD\\IDomainEvent.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\IDomainEvent.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\DDD\\IDomainEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:49:49.9Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IAggregrate.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\IAggregrate.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\DDD\\IAggregrate.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\IAggregrate.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\DDD\\IAggregrate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:48:23.737Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Identity",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Identity.csproj",
+              "RelativeDocumentMoniker": "Modules\\Identity\\Identity.csproj",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Identity.csproj",
+              "RelativeToolTip": "Modules\\Identity\\Identity.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-26T16:44:18.248Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Identity"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Bootstrapper\\API\\Program.cs",
+              "RelativeDocumentMoniker": "Bootstrapper\\API\\Program.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Bootstrapper\\API\\Program.cs",
+              "RelativeToolTip": "Bootstrapper\\API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:20:48.818Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IEntity.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\IEntity.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\DDD\\IEntity.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\IEntity.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\DDD\\IEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:31:35.043Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\Entity.cs",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Data\\DDD\\Entity.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Data\\DDD\\Entity.cs",
+              "RelativeToolTip": "Shared\\Shared\\Data\\DDD\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:30:36.964Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmployeeModule.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\EmployeeModule.cs",
+              "RelativeDocumentMoniker": "Modules\\Employee\\EmployeeModule.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\EmployeeModule.cs",
+              "RelativeToolTip": "Modules\\Employee\\EmployeeModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:11:22.081Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Data\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "Modules\\Employee\\Data\\EmployeeDbContext.cs",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Data\\EmployeeDbContext.cs",
+              "RelativeToolTip": "Modules\\Employee\\Data\\EmployeeDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T16:24:31.066Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Employee",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Employee.csproj",
+              "RelativeDocumentMoniker": "Modules\\Employee\\Employee.csproj",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Employee.csproj",
+              "RelativeToolTip": "Modules\\Employee\\Employee.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-26T16:10:24.426Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Employee"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Shared",
+              "DocumentMoniker": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Shared.csproj",
+              "RelativeDocumentMoniker": "Shared\\Shared\\Shared.csproj",
+              "ToolTip": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Shared.csproj",
+              "RelativeToolTip": "Shared\\Shared\\Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-26T16:04:51.278Z",
+              "EditorCaption": "",
+              "OwnerCaption": "Shared"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

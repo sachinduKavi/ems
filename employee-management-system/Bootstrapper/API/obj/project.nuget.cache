@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "XF0xysRjG4U=",
+  "dgSpecHash": "fPHpqDuJE5Y=",
   "success": true,
   "projectFilePath": "E:\\Projects\\EMS\\employee-management-system\\Bootstrapper\\API\\API.csproj",
   "expectedPackageFiles": [
@@ -9,6 +9,8 @@
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\fluentvalidation\\12.2.0\\fluentvalidation.12.2.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.2.0\\fluentvalidation.dependencyinjectionextensions.12.2.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\humanizer.core\\3.0.10\\humanizer.core.3.0.10.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mapster\\10.1.0-pre04\\mapster.10.1.0-pre04.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mapster.core\\10.1.0-pre04\\mapster.core.10.1.0-pre04.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mediatr\\15.0.0\\mediatr.15.0.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.aspnetcore.authentication.jwtbearer\\11.0.1\\microsoft.aspnetcore.authentication.jwtbearer.11.0.1.nupkg.sha512",

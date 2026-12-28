@@ -1,4 +1,4 @@
-using Identity.Data;
+using Carter;
 using Shared.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -20,7 +20,20 @@ builder.Services.AddMediatRWithAssemblies(
     identityAssembly
     );
 
+builder.Services.AddCors();
+
 var app = builder.Build();
+
+app.MapCarter();
+
+app.UseCors(opt =>
+{
+    opt
+        .AllowAnyHeader()
+        .AllowAnyOrigin()
+        .AllowAnyMethod();
+    
+});
 
 app
     .UseEmployeeModule()

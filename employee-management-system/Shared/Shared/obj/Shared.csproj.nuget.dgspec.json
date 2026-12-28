@@ -60,6 +60,10 @@
               "target": "Package",
               "version": "[12.2.0, )"
             },
+            "Mapster": {
+              "target": "Package",
+              "version": "[10.1.0-pre04, )"
+            },
             "MediatR": {
               "target": "Package",
               "version": "[15.0.0, )"

@@ -177,3 +177,10 @@ E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\ru
 E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\obj\Debug\net11.0\API.sourcelink.json
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Mapster.dll
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Mapster.Core.dll
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Identity.Contacts.dll
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Shared.Contacts.dll
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Identity.Contacts.pdb
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Shared.Contacts.pdb

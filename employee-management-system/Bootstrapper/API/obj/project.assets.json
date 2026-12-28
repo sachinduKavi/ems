@@ -84,6 +84,27 @@
           "buildTransitive/Humanizer.Core.targets": {}
         }
       },
+      "Mapster/10.1.0-pre04": {
+        "type": "package",
+        "dependencies": {
+          "Mapster.Core": "10.1.0-pre04"
+        },
+        "compile": {
+          "lib/net10.0/Mapster.dll": {}
+        },
+        "runtime": {
+          "lib/net10.0/Mapster.dll": {}
+        }
+      },
+      "Mapster.Core/10.1.0-pre04": {
+        "type": "package",
+        "compile": {
+          "lib/netstandard2.0/Mapster.Core.dll": {}
+        },
+        "runtime": {
+          "lib/netstandard2.0/Mapster.Core.dll": {}
+        }
+      },
       "MediatR/15.0.0": {
         "type": "package",
         "dependencies": {
@@ -1062,7 +1083,8 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
         "dependencies": {
-          "Shared": "1.0.0"
+          "Shared": "1.0.0",
+          "Shared.Contacts": "1.0.0"
         },
         "compile": {
           "bin/placeholder/Employee.dll": {}
@@ -1075,9 +1097,11 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
         "dependencies": {
+          "Identity.Contacts": "1.0.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "11.0.1",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "11.0.1",
-          "Shared": "1.0.0"
+          "Shared": "1.0.0",
+          "Shared.Contacts": "1.0.0"
         },
         "compile": {
           "bin/placeholder/Identity.dll": {}
@@ -1086,12 +1110,23 @@
           "bin/placeholder/Identity.dll": {}
         }
       },
+      "Identity.Contacts/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/Identity.Contacts.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Identity.Contacts.dll": {}
+        }
+      },
       "Shared/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
         "dependencies": {
           "Carter": "11.0.0",
           "FluentValidation.DependencyInjectionExtensions": "12.2.0",
+          "Mapster": "10.1.0-pre04",
           "MediatR": "15.0.0",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1"
         },
@@ -1100,6 +1135,19 @@
         },
         "runtime": {
           "bin/placeholder/Shared.dll": {}
+        }
+      },
+      "Shared.Contacts/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "MediatR": "15.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Shared.Contacts.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Shared.Contacts.dll": {}
         }
       }
     }
@@ -1188,6 +1236,35 @@
         "lib/netstandard2.0/Humanizer.dll",
         "lib/netstandard2.0/Humanizer.xml",
         "logo.png"
+      ]
+    },
+    "Mapster/10.1.0-pre04": {
+      "sha512": "jgCm5i49+t04PPl14Oc1u6fF9otUU4LdQ3a2u9PV+xbz6lKxLJ33+/hMJThUEMP+eKg1WfKJRAG0a29r+ue+dA==",
+      "type": "package",
+      "path": "mapster/10.1.0-pre04",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "icon.png",
+        "lib/net10.0/Mapster.dll",
+        "lib/net8.0/Mapster.dll",
+        "lib/net9.0/Mapster.dll",
+        "lib/netstandard2.0/Mapster.dll",
+        "mapster.10.1.0-pre04.nupkg.sha512",
+        "mapster.nuspec"
+      ]
+    },
+    "Mapster.Core/10.1.0-pre04": {
+      "sha512": "FNJi5VGPFj/ANJjiJ6Oxqnn5iGl6SAFnBwErBDdtuoS1M2w/YJIJpjjjxYnko0++8ptD6Zn9edeQV50Jqa2UMw==",
+      "type": "package",
+      "path": "mapster.core/10.1.0-pre04",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "icon.png",
+        "lib/netstandard2.0/Mapster.Core.dll",
+        "mapster.core.10.1.0-pre04.nupkg.sha512",
+        "mapster.core.nuspec"
       ]
     },
     "MediatR/15.0.0": {
@@ -2429,18 +2506,28 @@
     },
     "Employee/1.0.0": {
       "type": "project",
-      "path": "../../Modules/Employee/Employee.csproj",
-      "msbuildProject": "../../Modules/Employee/Employee.csproj"
+      "path": "../../Modules/Employee/Employee/Employee.csproj",
+      "msbuildProject": "../../Modules/Employee/Employee/Employee.csproj"
     },
     "Identity/1.0.0": {
       "type": "project",
-      "path": "../../Modules/Identity/Identity.csproj",
-      "msbuildProject": "../../Modules/Identity/Identity.csproj"
+      "path": "../../Modules/Identity/Identity/Identity.csproj",
+      "msbuildProject": "../../Modules/Identity/Identity/Identity.csproj"
+    },
+    "Identity.Contacts/1.0.0": {
+      "type": "project",
+      "path": "../../Modules/Identity/Identity.Contacts/Identity.Contacts.csproj",
+      "msbuildProject": "../../Modules/Identity/Identity.Contacts/Identity.Contacts.csproj"
     },
     "Shared/1.0.0": {
       "type": "project",
       "path": "../../Shared/Shared/Shared.csproj",
       "msbuildProject": "../../Shared/Shared/Shared.csproj"
+    },
+    "Shared.Contacts/1.0.0": {
+      "type": "project",
+      "path": "../../Shared/Shared.Contacts/Shared.Contacts.csproj",
+      "msbuildProject": "../../Shared/Shared.Contacts/Shared.Contacts.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -2483,11 +2570,11 @@
           "framework": "net11.0",
           "targetAlias": "net11.0",
           "projectReferences": {
-            "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Employee.csproj": {
-              "projectPath": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Employee.csproj"
+            "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Employee\\Employee.csproj": {
+              "projectPath": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Employee\\Employee\\Employee.csproj"
             },
-            "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Identity.csproj": {
-              "projectPath": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Identity.csproj"
+            "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Identity\\Identity.csproj": {
+              "projectPath": "E:\\Projects\\EMS\\employee-management-system\\Modules\\Identity\\Identity\\Identity.csproj"
             }
           }
         }

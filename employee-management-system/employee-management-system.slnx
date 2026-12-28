@@ -4,12 +4,14 @@
   </Folder>
   <Folder Name="/Modules/" />
   <Folder Name="/Modules/Employee/">
-    <Project Path="Modules/Employee/Employee.csproj" Id="53e9f073-c6a3-412b-a18e-0d91eac6be4b" />
+    <Project Path="Modules/Employee/Employee/Employee.csproj" Id="53e9f073-c6a3-412b-a18e-0d91eac6be4b" />
   </Folder>
   <Folder Name="/Modules/Identity/">
-    <Project Path="Modules/Identity/Identity.csproj" Id="14fcd4b3-87b6-4ebd-b76c-c206a0f2c11e" />
+    <Project Path="Modules/Identity/Identity.Contacts/Identity.Contacts.csproj" />
+    <Project Path="Modules/Identity/Identity/Identity.csproj" Id="14fcd4b3-87b6-4ebd-b76c-c206a0f2c11e" />
   </Folder>
   <Folder Name="/Shared/">
+    <Project Path="Shared/Shared.Contacts/Shared.Contacts.csproj" />
     <Project Path="Shared/Shared/Shared.csproj" />
   </Folder>
 </Solution>

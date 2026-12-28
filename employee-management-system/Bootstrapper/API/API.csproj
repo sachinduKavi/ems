@@ -7,8 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Modules\Employee\Employee.csproj" />
-    <ProjectReference Include="..\..\Modules\Identity\Identity.csproj" />
+    <ProjectReference Include="..\..\Modules\Employee\Employee\Employee.csproj" />
+    <ProjectReference Include="..\..\Modules\Identity\Identity\Identity.csproj" />
   </ItemGroup>
 
   <ItemGroup>

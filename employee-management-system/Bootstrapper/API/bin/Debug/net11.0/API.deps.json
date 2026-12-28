@@ -72,6 +72,27 @@
           }
         }
       },
+      "Mapster/10.1.0-pre04": {
+        "dependencies": {
+          "Mapster.Core": "10.1.0-pre04"
+        },
+        "runtime": {
+          "lib/net10.0/Mapster.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.1.0.0",
+            "localPath": "Mapster.dll"
+          }
+        }
+      },
+      "Mapster.Core/10.1.0-pre04": {
+        "runtime": {
+          "lib/netstandard2.0/Mapster.Core.dll": {
+            "assemblyVersion": "10.1.0.0",
+            "fileVersion": "10.1.0.0",
+            "localPath": "Mapster.Core.dll"
+          }
+        }
+      },
       "MediatR/15.0.0": {
         "dependencies": {
           "MediatR.Contracts": "2.0.1",
@@ -912,7 +933,8 @@
       },
       "Employee/1.0.0": {
         "dependencies": {
-          "Shared": "1.0.0"
+          "Shared": "1.0.0",
+          "Shared.Contacts": "1.0.0"
         },
         "runtime": {
           "Employee.dll": {
@@ -923,12 +945,22 @@
       },
       "Identity/1.0.0": {
         "dependencies": {
+          "Identity.Contacts": "1.0.0",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "11.0.1",
           "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "11.0.1",
-          "Shared": "1.0.0"
+          "Shared": "1.0.0",
+          "Shared.Contacts": "1.0.0"
         },
         "runtime": {
           "Identity.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Identity.Contacts/1.0.0": {
+        "runtime": {
+          "Identity.Contacts.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -938,11 +970,23 @@
         "dependencies": {
           "Carter": "11.0.0",
           "FluentValidation.DependencyInjectionExtensions": "12.2.0",
+          "Mapster": "10.1.0-pre04",
           "MediatR": "15.0.0",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1"
         },
         "runtime": {
           "Shared.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Shared.Contacts/1.0.0": {
+        "dependencies": {
+          "MediatR": "15.0.0"
+        },
+        "runtime": {
+          "Shared.Contacts.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -990,6 +1034,20 @@
       "sha512": "sha512-yZIhtw8sYuvsONzQbZxWpR60tMWYHXoo0DL6nyOqSFiU5POjBTSEyWFpTQtJEZuy+oqiYTXKXY/Mjx7KnqIQFw==",
       "path": "humanizer.core/3.0.10",
       "hashPath": "humanizer.core.3.0.10.nupkg.sha512"
+    },
+    "Mapster/10.1.0-pre04": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jgCm5i49+t04PPl14Oc1u6fF9otUU4LdQ3a2u9PV+xbz6lKxLJ33+/hMJThUEMP+eKg1WfKJRAG0a29r+ue+dA==",
+      "path": "mapster/10.1.0-pre04",
+      "hashPath": "mapster.10.1.0-pre04.nupkg.sha512"
+    },
+    "Mapster.Core/10.1.0-pre04": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FNJi5VGPFj/ANJjiJ6Oxqnn5iGl6SAFnBwErBDdtuoS1M2w/YJIJpjjjxYnko0++8ptD6Zn9edeQV50Jqa2UMw==",
+      "path": "mapster.core/10.1.0-pre04",
+      "hashPath": "mapster.core.10.1.0-pre04.nupkg.sha512"
     },
     "MediatR/15.0.0": {
       "type": "package",
@@ -1288,7 +1346,17 @@
       "serviceable": false,
       "sha512": ""
     },
+    "Identity.Contacts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
     "Shared/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Shared.Contacts/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

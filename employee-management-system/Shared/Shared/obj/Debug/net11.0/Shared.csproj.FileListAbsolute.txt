@@ -14,3 +14,4 @@ E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\Share
 E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\Shared.genruntimeconfig.cache
 E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\ref\Shared.dll
 E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\Shared.csproj.Up2Date
+E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\Shared.sourcelink.json

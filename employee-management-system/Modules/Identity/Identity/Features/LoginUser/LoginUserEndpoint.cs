@@ -17,6 +17,8 @@ public record LoginStatusRequest();
 
 public record LoginStatusResponse(bool IsAuthenticated);
 
+public record LogoutCommandResponse(bool IsSuccess);
+
 public class LoginUserEndpoint : ICarterModule
 {
     public void AddRoutes(IEndpointRouteBuilder app)
@@ -53,5 +55,12 @@ public class LoginUserEndpoint : ICarterModule
         });
 
         app.MapGet(pattern: "user/status", (HttpContext context) => Results.Ok(new LoginStatusResponse(context?.User?.Identity?.IsAuthenticated ?? false)));
+
+        app.MapGet("user/logout", (HttpContext context) =>
+        {
+            // Removing the cookie from the the client
+            context.Response.Cookies.Delete("identity-cookie");
+            return Results.Ok(new LogoutCommandResponse(true));
+        });
     }
 }

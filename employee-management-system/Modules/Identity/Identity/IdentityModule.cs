@@ -1,12 +1,15 @@
-﻿using Identity.Data;
+﻿using System.Text;
+using Identity.Data;
 using Identity.Data.Repository;
 using Identity.Models;
 using Identity.Services.TokenService;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.IdentityModel.Tokens;
 
 namespace Identity;
 
@@ -37,12 +40,49 @@ public static class IdentityModule
         })
             .AddEntityFrameworkStores<Context>()
             .AddDefaultTokenProviders();
+        
+        // JWT Authentication Configurations ....
+        services.AddAuthentication(opt =>
+            {
+                opt.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+                opt.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+            })
+            .AddCookie(opt =>
+            {
+                opt.Cookie.Name = "identity-cookie";
+            })
+            .AddJwtBearer(opt =>
+            {
+                opt.TokenValidationParameters = new TokenValidationParameters()
+                {
+                    ValidateIssuerSigningKey = true,
+                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(configuration["JWT:Key"]!)),
+                    ValidIssuer = "EMS",
+                    ValidateIssuer = true,
+                    ValidateAudience = false,
+                    ValidateLifetime = true,
+                    ClockSkew = TimeSpan.Zero
+                };
+
+                opt.Events = new JwtBearerEvents()
+                {
+                    OnMessageReceived = context =>
+                    {
+                        context.Token = context.Request.Cookies["identity-cookie"];
+                        return Task.CompletedTask;
+                    }
+                };
+            });
+
+        services.AddAuthorization();
 
         return services;
     }
 
     public static IApplicationBuilder UseIdentityModule(this IApplicationBuilder builder)
     {
+        builder.UseAuthentication();
+        builder.UseAuthorization();
         return builder;
     }
 }

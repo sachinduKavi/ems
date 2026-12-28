@@ -14,16 +14,19 @@ internal class LoginUserHandler(SignInManager<AppUser> signInManager, ITokenServ
 {
     public async Task<LoginUserResult> Handle(LoginUserCommand command, CancellationToken cancellationToken)
     {
-        if (command.User is null || command.User.Email is null && command.User.UserName is null)
+        if (command.User.Email is null && command.User.UserName is null)
         {   
-            throw new Exception("Username or Email is required");
+            return new LoginUserResult(false, null);
         }
 
         var user = await signInManager.UserManager
-                    .Users.Where(usr => usr.UserName == command.User.UserName || command.User.Email == usr.Email)
-                    .AsNoTracking()
-                    .FirstOrDefaultAsync(cancellationToken)
-                            ?? throw new Exception("User not found");
+            .Users
+            .Where(usr => usr.UserName == command.User.UserName || command.User.Email == usr.Email)
+            .AsNoTracking()
+            .FirstOrDefaultAsync(cancellationToken);
+        
+        if (user is null)                   
+            return new LoginUserResult(false, null);
 
 
         var signIn = await signInManager.CheckPasswordSignInAsync(user, command.User.Password, false);

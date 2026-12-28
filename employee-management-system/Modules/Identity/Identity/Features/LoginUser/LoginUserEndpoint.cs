@@ -1,5 +1,6 @@
 ﻿using Carter;
 using Identity.Contacts.Dtos;
+using Identity.Models;
 using Mapster;
 using MediatR;
 using Microsoft.AspNetCore.Builder;
@@ -9,8 +10,12 @@ using Microsoft.AspNetCore.Routing;
 namespace Identity.Features.LoginUser;
 
 public record LoginUserRequest(LoginUserDto User);
-
 public record LoginUserResponse(bool IsSuccess, string Token);
+
+
+public record LoginStatusRequest();
+
+public record LoginStatusResponse(bool IsAuthenticated);
 
 public class LoginUserEndpoint : ICarterModule
 {
@@ -20,18 +25,19 @@ public class LoginUserEndpoint : ICarterModule
         {
             var command = request.Adapt<LoginUserCommand>();
             var result = await sender.Send(command);
-
+            
+            var cookieOptions = new CookieOptions()
+            {
+                HttpOnly = true,
+                SameSite = SameSiteMode.None,
+                Expires = DateTimeOffset.UtcNow.AddDays(60),
+                IsEssential = true,
+                Secure = true
+            };
             if (result.IsSuccess)
             {
                 // Create cookie 
-                var cookieOptions = new CookieOptions()
-                {
-                    HttpOnly = true,
-                    SameSite = SameSiteMode.None,
-                    Expires = DateTimeOffset.UtcNow.AddDays(60),
-                    IsEssential = true,
-                    Secure = true
-                };
+               
                 
                 context.Response.Cookies.Append(
                     "identity-cookie",
@@ -42,8 +48,10 @@ public class LoginUserEndpoint : ICarterModule
                 return Results.Ok(response);
             }
             
-            context.Response.Cookies.Delete("identity-cookie");
+            context.Response.Cookies.Delete("identity-cookie", cookieOptions);
             return Results.Unauthorized();
         });
+
+        app.MapGet(pattern: "user/status", (HttpContext context) => Results.Ok(new LoginStatusResponse(context?.User?.Identity?.IsAuthenticated ?? false)));
     }
 }

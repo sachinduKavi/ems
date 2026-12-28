@@ -1,4 +1,6 @@
 using Carter;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.IdentityModel.Tokens;
 using Shared.Extensions;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -19,6 +21,8 @@ builder.Services.AddMediatRWithAssemblies(
     employeeAssemblies,
     identityAssembly
     );
+
+
 
 builder.Services.AddCors();
 

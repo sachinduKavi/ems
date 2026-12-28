@@ -29,10 +29,10 @@ app.MapCarter();
 app.UseCors(opt =>
 {
     opt
+        .WithOrigins(["http://localhost:4200"])
         .AllowAnyHeader()
-        .AllowAnyOrigin()
-        .AllowAnyMethod();
-    
+        .AllowAnyMethod()
+        .AllowCredentials();
 });
 
 app

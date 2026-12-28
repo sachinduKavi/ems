@@ -1,6 +1,7 @@
 ﻿using Identity.Data;
 using Identity.Data.Repository;
 using Identity.Models;
+using Identity.Services.TokenService;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
@@ -16,6 +17,7 @@ public static class IdentityModule
         var connectionString = configuration.GetConnectionString("DefaultConnection");
 
         services.AddScoped<IIdentityRepository, IdentityRepository>();
+        services.AddScoped<ITokenService, TokenService>();
 
         services.AddDbContext<Context>(opt =>
         {

@@ -184,3 +184,5 @@ E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Id
 E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Shared.Contacts.dll
 E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Identity.Contacts.pdb
 E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Shared.Contacts.pdb
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Employee.Contracts.dll
+E:\Projects\EMS\employee-management-system\Bootstrapper\API\bin\Debug\net11.0\Employee.Contracts.pdb

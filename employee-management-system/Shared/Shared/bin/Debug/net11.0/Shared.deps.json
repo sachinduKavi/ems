@@ -14,7 +14,8 @@
           "MediatR": "15.0.0",
           "Microsoft.EntityFrameworkCore.Design": "11.0.1",
           "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1",
-          "Microsoft.EntityFrameworkCore.Tools": "11.0.1"
+          "Microsoft.EntityFrameworkCore.Tools": "11.0.1",
+          "Shared.Contacts": "1.0.0"
         },
         "runtime": {
           "Shared.dll": {}
@@ -918,6 +919,17 @@
             "localPath": "System.Security.Cryptography.ProtectedData.dll"
           }
         }
+      },
+      "Shared.Contacts/1.0.0": {
+        "dependencies": {
+          "MediatR": "15.0.0"
+        },
+        "runtime": {
+          "Shared.Contacts.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -1255,6 +1267,11 @@
       "sha512": "sha512-zyXIA630BG8DQnWzzS6WATjnnzXdelvJaW9U/qajt+09JV7Xvu8YuvQdwLldmPF4W5jYS76811eGcDdXxGYmfw==",
       "path": "system.security.cryptography.protecteddata/9.0.21",
       "hashPath": "system.security.cryptography.protecteddata.9.0.21.nupkg.sha512"
+    },
+    "Shared.Contacts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }

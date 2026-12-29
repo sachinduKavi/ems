@@ -933,11 +933,20 @@
       },
       "Employee/1.0.0": {
         "dependencies": {
+          "Employee.Contracts": "1.0.0",
           "Shared": "1.0.0",
           "Shared.Contacts": "1.0.0"
         },
         "runtime": {
           "Employee.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Employee.Contracts/1.0.0": {
+        "runtime": {
+          "Employee.Contracts.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -972,7 +981,8 @@
           "FluentValidation.DependencyInjectionExtensions": "12.2.0",
           "Mapster": "10.1.0-pre04",
           "MediatR": "15.0.0",
-          "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1"
+          "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1",
+          "Shared.Contacts": "1.0.0"
         },
         "runtime": {
           "Shared.dll": {
@@ -1337,6 +1347,11 @@
       "hashPath": "system.security.cryptography.protecteddata.9.0.21.nupkg.sha512"
     },
     "Employee/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Employee.Contracts/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

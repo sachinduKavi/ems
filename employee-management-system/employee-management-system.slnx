@@ -4,6 +4,7 @@
   </Folder>
   <Folder Name="/Modules/" />
   <Folder Name="/Modules/Employee/">
+    <Project Path="Modules/Employee/Employee.Contracts/Employee.Contracts.csproj" />
     <Project Path="Modules/Employee/Employee/Employee.csproj" Id="53e9f073-c6a3-412b-a18e-0d91eac6be4b" />
   </Folder>
   <Folder Name="/Modules/Identity/">

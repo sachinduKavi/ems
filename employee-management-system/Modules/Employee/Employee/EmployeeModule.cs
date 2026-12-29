@@ -1,4 +1,5 @@
 ﻿using Employee.Data;
+using Employee.Repository.Employee;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -12,6 +13,8 @@ public static class EmployeeModule
     public static IServiceCollection AddEmployeeModule(this IServiceCollection services, IConfiguration configuration) 
     {
         var connectionString = configuration.GetConnectionString("DefaultConnection");
+
+        services.AddScoped<IEmployeeRepository, EmployeeRepository>();
 
         services.AddDbContext<EmployeeDbContext>(opt =>
         {

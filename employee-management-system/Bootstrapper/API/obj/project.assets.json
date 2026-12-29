@@ -1083,6 +1083,7 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v11.0",
         "dependencies": {
+          "Employee.Contracts": "1.0.0",
           "Shared": "1.0.0",
           "Shared.Contacts": "1.0.0"
         },
@@ -1091,6 +1092,16 @@
         },
         "runtime": {
           "bin/placeholder/Employee.dll": {}
+        }
+      },
+      "Employee.Contracts/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "compile": {
+          "bin/placeholder/Employee.Contracts.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Employee.Contracts.dll": {}
         }
       },
       "Identity/1.0.0": {
@@ -1128,7 +1139,8 @@
           "FluentValidation.DependencyInjectionExtensions": "12.2.0",
           "Mapster": "10.1.0-pre04",
           "MediatR": "15.0.0",
-          "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1"
+          "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1",
+          "Shared.Contacts": "1.0.0"
         },
         "compile": {
           "bin/placeholder/Shared.dll": {}
@@ -2508,6 +2520,11 @@
       "type": "project",
       "path": "../../Modules/Employee/Employee/Employee.csproj",
       "msbuildProject": "../../Modules/Employee/Employee/Employee.csproj"
+    },
+    "Employee.Contracts/1.0.0": {
+      "type": "project",
+      "path": "../../Modules/Employee/Employee.Contracts/Employee.Contracts.csproj",
+      "msbuildProject": "../../Modules/Employee/Employee.Contracts/Employee.Contracts.csproj"
     },
     "Identity/1.0.0": {
       "type": "project",

@@ -22,7 +22,7 @@ builder.Services.AddMediatRWithAssemblies(
     identityAssembly
     );
 
-
+builder.Services.AddGeneralExtensions(builder.Configuration);
 
 builder.Services.AddCors();
 
@@ -38,7 +38,7 @@ app.UseCors(opt =>
         .AllowAnyMethod()
         .AllowCredentials();
 });
-
+app.UseGeneralExtensions();
 app
     .UseEmployeeModule()
     .UseIdentityModule();

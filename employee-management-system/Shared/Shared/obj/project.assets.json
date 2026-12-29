@@ -1210,6 +1210,19 @@
         "build": {
           "buildTransitive/net8.0/_._": {}
         }
+      },
+      "Shared.Contacts/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v11.0",
+        "dependencies": {
+          "MediatR": "15.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Shared.Contacts.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Shared.Contacts.dll": {}
+        }
       }
     }
   },
@@ -2757,6 +2770,11 @@
         "system.threading.ratelimiting.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "Shared.Contacts/1.0.0": {
+      "type": "project",
+      "path": "../Shared.Contacts/Shared.Contacts.csproj",
+      "msbuildProject": "../Shared.Contacts/Shared.Contacts.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -2769,7 +2787,8 @@
       "Microsoft.EntityFrameworkCore.Design >= 11.0.1",
       "Microsoft.EntityFrameworkCore.SqlServer >= 11.0.1",
       "Microsoft.EntityFrameworkCore.Tools >= 11.0.1",
-      "Microsoft.Extensions.DependencyInjection >= 11.0.1"
+      "Microsoft.Extensions.DependencyInjection >= 11.0.1",
+      "Shared.Contacts >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -2804,7 +2823,11 @@
         "net11.0": {
           "framework": "net11.0",
           "targetAlias": "net11.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared.Contacts\\Shared.Contacts.csproj": {
+              "projectPath": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared.Contacts\\Shared.Contacts.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

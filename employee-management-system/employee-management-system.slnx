@@ -2,6 +2,10 @@
   <Folder Name="/Bootstrapper/">
     <Project Path="Bootstrapper/API/API.csproj" />
   </Folder>
+  <Folder Name="/Docker/">
+    <File Path="docker-compose.override.yml" />
+    <File Path="docker-compose.yml" />
+  </Folder>
   <Folder Name="/Modules/" />
   <Folder Name="/Modules/Employee/">
     <Project Path="Modules/Employee/Employee.Contracts/Employee.Contracts.csproj" />
@@ -11,8 +15,14 @@
     <Project Path="Modules/Identity/Identity.Contacts/Identity.Contacts.csproj" />
     <Project Path="Modules/Identity/Identity/Identity.csproj" Id="14fcd4b3-87b6-4ebd-b76c-c206a0f2c11e" />
   </Folder>
+  <Folder Name="/Modules/Notification/">
+    <Project Path="Modules/Notification/Notification.Contracts/Notification.Contracts.csproj" />
+    <Project Path="Modules/Notification/Notification.Infrastructure/Notification.Infrastructure.csproj" />
+    <Project Path="Modules/Notification/Notification/Notification.csproj" />
+  </Folder>
   <Folder Name="/Shared/">
     <Project Path="Shared/Shared.Contacts/Shared.Contacts.csproj" />
+    <Project Path="Shared/Shared.Messaging/Shared.Messaging.csproj" />
     <Project Path="Shared/Shared/Shared.csproj" />
   </Folder>
 </Solution>

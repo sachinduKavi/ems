@@ -6,6 +6,7 @@ using MediatR;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Routing;
+using Microsoft.Extensions.Logging;
 
 namespace Identity.Features.LoginUser;
 
@@ -19,7 +20,7 @@ public record LoginStatusResponse(bool IsAuthenticated);
 
 public record LogoutCommandResponse(bool IsSuccess);
 
-public class LoginUserEndpoint : ICarterModule
+public class LoginUserEndpoint(ILogger<LoginUserEndpoint> logger) : ICarterModule
 {
     public void AddRoutes(IEndpointRouteBuilder app)
     {
@@ -39,8 +40,6 @@ public class LoginUserEndpoint : ICarterModule
             if (result.IsSuccess)
             {
                 // Create cookie 
-               
-                
                 context.Response.Cookies.Append(
                     "identity-cookie",
                     result.Token!,
@@ -60,6 +59,7 @@ public class LoginUserEndpoint : ICarterModule
         {
             // Removing the cookie from the the client
             context.Response.Cookies.Delete("identity-cookie");
+            logger.LogInformation("User {UserId} logged out", context.User.FindFirst("userId")?.Value ?? "anonymous");
             return Results.Ok(new LogoutCommandResponse(true));
         });
     }

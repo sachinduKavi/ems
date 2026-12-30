@@ -1,28 +1,42 @@
 using Carter;
-using Microsoft.AspNetCore.Authentication.JwtBearer;
-using Microsoft.IdentityModel.Tokens;
 using Shared.Extensions;
+using DotNetEnv;
+using Notification;
 
+Env.TraversePath().Load();
 var builder = WebApplication.CreateBuilder(args);
 
 var employeeAssemblies = typeof(EmployeeModule).Assembly;
 var identityAssembly = typeof(IdentityModule).Assembly;
+var notificationAssemblies = typeof(NotificationModule).Assembly;
 
 builder.Services
     .AddEmployeeModule(builder.Configuration)
-    .AddIdentityModule(builder.Configuration);
+    .AddIdentityModule(builder.Configuration)
+    .AddNotificationModule(builder.Configuration);
 
 builder.Services.AddCarterWithAssemblies(
     employeeAssemblies,
-    identityAssembly
+    identityAssembly,
+    notificationAssemblies
     );
 
 builder.Services.AddMediatRWithAssemblies(
     employeeAssemblies,
-    identityAssembly
+    identityAssembly,
+    notificationAssemblies
     );
 
-builder.Services.AddGeneralExtensions(builder.Configuration);
+builder.Services.AddMasTransitWithAssemblies(
+    employeeAssemblies,
+    identityAssembly,
+    notificationAssemblies
+    );
+
+builder.Services
+    .AddRedis(builder.Configuration)
+    .AddSerilog(builder.Configuration, builder.Environment)
+    .AddGeneralExtensions(builder.Configuration);
 
 builder.Services.AddCors();
 
@@ -38,9 +52,12 @@ app.UseCors(opt =>
         .AllowAnyMethod()
         .AllowCredentials();
 });
-app.UseGeneralExtensions();
+
 app
+    .UseSerilog()
+    .UseGeneralExtensions()
     .UseEmployeeModule()
-    .UseIdentityModule();
+    .UseIdentityModule()
+    .UseNotificationModule();
 
 app.Run();

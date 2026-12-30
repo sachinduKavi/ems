@@ -10,6 +10,28 @@ services:
       - '1435:1433'
     volumes:
       - ems_sql_data:/var/opt/mssql
-
+    
+  logging-server:
+    image: datalust/seq:latest
+    container_name: logging-container
+    environment:
+      ACCEPT_EULA: 'Y'
+      SEQ_PASSWORD: "seq_logging"
+    ports:
+      - '80:80'
+      - '5341:5341'
+    volumes:
+      - ems_seq_data:/data
+    
+  redis-server:
+    image: redis:8.8.6-trixie
+    container_name: redis-container
+    ports:
+      - '6379:6379'
+    volumes:
+      - ems_redis_data:/usr/local/etc/redis
+    
 volumes:
   ems_sql_data:
+  ems_seq_data:
+  ems_redis_data:

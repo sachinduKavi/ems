@@ -54,23 +54,22 @@ public class EmployeeEntity : Aggregrate<Guid>
         return employeeEntity;
     }
 
-    public void Update(string Title, string FirstName, string MiddleName, string LastName, string Initials,
-        string Gender, DateTime DateOfBirth, string MaritialState, string Nationality, DateTime JoinDate,
-        DateTime ResignDate, string ContactNumber, decimal BasicSalary)
+    public void Update(EmployeeEntity employeeEntity)
     {
-        this.Title = Title;
-        this.FirstName = FirstName;
-        this.MiddleName = MiddleName;
-        this.LastName = LastName;
-        this.Initials = Initials;
-        this.Gender = Gender;
-        this.DateOfBirth = DateOfBirth;
-        this.MaritialState = MaritialState;
-        this.Nationality = Nationality;
-        this.JoinDate = JoinDate;
-        this.ResignDate = ResignDate;
-        this.ContactNumber = ContactNumber;
-        this.BasicSalary = BasicSalary;
+        this.Title = employeeEntity.Title;
+        this.FirstName = employeeEntity.FirstName;
+        this.MiddleName = employeeEntity.MiddleName;
+        this.LastName = employeeEntity.LastName;
+        this.Initials = employeeEntity.Initials;
+        this.Gender = employeeEntity.Gender;
+        this.DateOfBirth = employeeEntity.DateOfBirth;
+        this.MaritialState = employeeEntity.MaritialState;
+        this.Nationality = employeeEntity.Nationality;
+        this.JoinDate = employeeEntity.JoinDate;
+        this.ResignDate = employeeEntity.ResignDate;
+        this.ContactNumber = employeeEntity.ContactNumber;
+        this.BasicSalary = employeeEntity.BasicSalary;
+        this.DesignationId = employeeEntity.DesignationId;
     }
     
 }

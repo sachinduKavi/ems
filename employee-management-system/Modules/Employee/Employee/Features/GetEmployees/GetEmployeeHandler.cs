@@ -1,6 +1,5 @@
 ﻿using Employee.Contracts.Dtos;
 using Employee.Repository.Employee;
-using Mapster;
 using Shared.Contacts.CQRS;
 using Shared.Contacts.Pagination;
 
@@ -15,13 +14,7 @@ public class GetEmployeeHandler(IEmployeeRepository repository) : IQueryHandler<
     {
         var employees = await repository.GetEmployeeAsync(request.paginationRequest, cancellationToken);
         var totalCount = await repository.CountEmployeesAsync(cancellationToken);
-        var employeesDto = employees.Select(employee =>
-        {
-            var dto = employee.Adapt<EmployeeDto>();
-            dto.DesignationName = employee.EmployeeDesignation?.Name;
-            return dto;
-        }).ToList();
-        
-        return new GetEmployeeResult(employeesDto, totalCount);
+
+        return new GetEmployeeResult(employees, totalCount);
     }
 }

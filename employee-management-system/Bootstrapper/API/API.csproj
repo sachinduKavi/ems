@@ -9,13 +9,16 @@
   <ItemGroup>
     <ProjectReference Include="..\..\Modules\Employee\Employee\Employee.csproj" />
     <ProjectReference Include="..\..\Modules\Identity\Identity\Identity.csproj" />
+    <ProjectReference Include="..\..\Modules\Notification\Notification\Notification.csproj" />
   </ItemGroup>
 
   <ItemGroup>
+    <PackageReference Include="DotNetEnv" Version="3.2.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Serilog.Sinks.Seq" Version="9.2.0" />
   </ItemGroup>
 
 </Project>

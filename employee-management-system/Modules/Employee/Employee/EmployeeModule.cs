@@ -15,6 +15,7 @@ public static class EmployeeModule
         var connectionString = configuration.GetConnectionString("DefaultConnection");
 
         services.AddScoped<IEmployeeRepository, EmployeeRepository>();
+        services.Decorate<IEmployeeRepository, CacheEmployeeRepositor>();
 
         services.AddDbContext<EmployeeDbContext>(opt =>
         {

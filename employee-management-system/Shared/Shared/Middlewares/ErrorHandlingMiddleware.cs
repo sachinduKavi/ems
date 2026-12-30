@@ -1,11 +1,12 @@
 ﻿using Microsoft.AspNetCore.Http;
+using Microsoft.Extensions.Logging;
 using System;
 using System.Collections.Generic;
 using Shared.Contacts.Dtos;
 
 namespace Shared.Middlewares;
 
-public class ErrorHandlingMiddleware(RequestDelegate next)
+public class ErrorHandlingMiddleware(RequestDelegate next, ILogger<ErrorHandlingMiddleware> logger)
 {
     private readonly RequestDelegate _next = next;
 
@@ -18,8 +19,20 @@ public class ErrorHandlingMiddleware(RequestDelegate next)
         catch (Exception ex)
         {
             var (statusCode, message, data) = MapException(ex);
+            LogException(context, ex, statusCode);
             await WriteErrorAsync(context, statusCode, message, data);
         }
+    }
+
+    private void LogException(HttpContext context, Exception exception, int statusCode)
+    {
+        // Only unexpected failures need a stack trace.
+        if (statusCode >= 500)
+            logger.LogError(exception, "Unhandled exception for {RequestMethod} {RequestPath}",
+                context.Request.Method, context.Request.Path);
+        else
+            logger.LogWarning("{RequestMethod} {RequestPath} rejected with {StatusCode}: {Reason}",
+                context.Request.Method, context.Request.Path, statusCode, exception.Message);
     }
 
     private static (int StatusCode, string Message, object? Data) MapException(Exception exception) => exception switch

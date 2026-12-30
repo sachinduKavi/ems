@@ -57,7 +57,9 @@ app
     .UseSerilog()
     .UseGeneralExtensions()
     .UseEmployeeModule()
-    .UseIdentityModule()
+    .UseIdentityModule();
+    
+app
     .UseNotificationModule();
 
 app.Run();

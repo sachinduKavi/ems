@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "dgSpecHash": "2KOZOvqJbOI=",
-  "success": false,
+  "dgSpecHash": "rra30+q58Z4=",
+  "success": true,
   "projectFilePath": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Shared.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\carter\\11.0.0\\carter.11.0.0.nupkg.sha512",
@@ -11,9 +11,9 @@
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\humanizer.core\\3.0.10\\humanizer.core.3.0.10.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mapster\\10.1.0-pre04\\mapster.10.1.0-pre04.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mapster.core\\10.1.0-pre04\\mapster.core.10.1.0-pre04.nupkg.sha512",
-    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\masstransit\\9.3.1\\masstransit.9.3.1.nupkg.sha512",
-    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\masstransit.abstractions\\9.3.1\\masstransit.abstractions.9.3.1.nupkg.sha512",
-    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\masstransit.rabbitmq\\9.3.2-develop.263\\masstransit.rabbitmq.9.3.2-develop.263.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\masstransit\\8.3.4\\masstransit.8.3.4.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\masstransit.abstractions\\8.3.4\\masstransit.abstractions.8.3.4.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\masstransit.rabbitmq\\8.3.4\\masstransit.rabbitmq.8.3.4.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mediatr\\15.0.0\\mediatr.15.0.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.aspnetcore.http.abstractions\\2.3.15\\microsoft.aspnetcore.http.abstractions.2.3.15.nupkg.sha512",
@@ -43,8 +43,8 @@
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.configuration.binder\\11.0.1\\microsoft.extensions.configuration.binder.11.0.1.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\11.0.1\\microsoft.extensions.dependencyinjection.11.0.1.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.dependencymodel\\11.0.1\\microsoft.extensions.dependencymodel.11.0.1.nupkg.sha512",
-    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.diagnostics.healthchecks\\11.0.0\\microsoft.extensions.diagnostics.healthchecks.11.0.0.nupkg.sha512",
-    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.diagnostics.healthchecks.abstractions\\11.0.0\\microsoft.extensions.diagnostics.healthchecks.abstractions.11.0.0.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.diagnostics.healthchecks\\9.0.0\\microsoft.extensions.diagnostics.healthchecks.9.0.0.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.diagnostics.healthchecks.abstractions\\9.0.0\\microsoft.extensions.diagnostics.healthchecks.abstractions.9.0.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.extensions.logging\\11.0.1\\microsoft.extensions.logging.11.0.1.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.identitymodel.abstractions\\8.16.0\\microsoft.identitymodel.abstractions.8.16.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\8.16.0\\microsoft.identitymodel.jsonwebtokens.8.16.0.nupkg.sha512",
@@ -56,7 +56,7 @@
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\microsoft.visualstudio.solutionpersistence\\1.0.52\\microsoft.visualstudio.solutionpersistence.1.0.52.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
-    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\rabbitmq.client\\7.3.1\\rabbitmq.client.7.3.1.nupkg.sha512",
+    "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\rabbitmq.client\\7.0.0\\rabbitmq.client.7.0.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\respite\\4.0.0-rc2\\respite.4.0.0-rc2.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\scrutor\\7.0.0\\scrutor.7.0.0.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\serilog\\4.4.3-dev-02525\\serilog.4.4.3-dev-02525.nupkg.sha512",
@@ -84,17 +84,5 @@
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.21\\system.security.cryptography.protecteddata.9.0.21.nupkg.sha512",
     "C:\\Users\\Sachindu Kavishka\\.nuget\\packages\\system.threading.ratelimiting\\9.0.21\\system.threading.ratelimiting.9.0.21.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1605",
-      "level": "Error",
-      "message": "Warning As Error: Detected package downgrade: MassTransit from 9.3.2-develop.263 to 9.3.1. Reference the package directly from the project to select a different version. \r\n Shared -> Shared.Messaging -> MassTransit.RabbitMQ 9.3.2-develop.263 -> MassTransit (>= 9.3.2-develop.263) \r\n Shared -> Shared.Messaging -> MassTransit (>= 9.3.1)",
-      "projectPath": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Shared.csproj",
-      "filePath": "E:\\Projects\\EMS\\employee-management-system\\Shared\\Shared\\Shared.csproj",
-      "libraryId": "MassTransit",
-      "targetGraphs": [
-        "net11.0"
-      ]
-    }
-  ]
+  "logs": []
 }

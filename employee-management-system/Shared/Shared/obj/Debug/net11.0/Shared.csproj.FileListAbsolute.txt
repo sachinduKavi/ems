@@ -17,3 +17,5 @@ E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\Share
 E:\Projects\EMS\employee-management-system\Shared\Shared\obj\Debug\net11.0\Shared.sourcelink.json
 E:\Projects\EMS\employee-management-system\Shared\Shared\bin\Debug\net11.0\Shared.Contacts.dll
 E:\Projects\EMS\employee-management-system\Shared\Shared\bin\Debug\net11.0\Shared.Contacts.pdb
+E:\Projects\EMS\employee-management-system\Shared\Shared\bin\Debug\net11.0\Shared.Messaging.dll
+E:\Projects\EMS\employee-management-system\Shared\Shared\bin\Debug\net11.0\Shared.Messaging.pdb

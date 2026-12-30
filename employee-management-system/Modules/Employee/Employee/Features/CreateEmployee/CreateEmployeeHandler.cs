@@ -15,7 +15,7 @@ public class CreateEmployeeHandler(IEmployeeRepository repository, ILogger<Creat
 {
     public async Task<CreateEmployeeResult> Handle(CreateEmployeeCommand command, CancellationToken cancellationToken)
     {
-        var employee = command.Employee.Adapt<EmployeeEntity>();
+        var employee = EmployeeEntity.Create(command.Employee.Adapt<EmployeeEntity>());
         repository.CreateEmployee(employee);
         await repository.SaveChangesAsync(cancellationToken);
         logger.LogInformation("Employee {EmployeeId} created", employee.Id);

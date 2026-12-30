@@ -6,4 +6,8 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\..\Identity\Identity.Contacts\Identity.Contacts.csproj" />
+    </ItemGroup>
+
 </Project>

@@ -437,11 +437,11 @@
           "dependencies": {
             "MassTransit": {
               "target": "Package",
-              "version": "[9.3.1, )"
+              "version": "[8.3.4, )"
             },
             "MassTransit.RabbitMQ": {
               "target": "Package",
-              "version": "[9.3.2-develop.263, )"
+              "version": "[8.3.4, )"
             }
           },
           "imports": [

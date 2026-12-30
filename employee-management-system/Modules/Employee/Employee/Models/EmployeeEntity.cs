@@ -17,6 +17,7 @@ public class EmployeeEntity : Aggregrate<Guid>
     public string LastName { get; private set; } = null!;
     public string Initials { get; private set; } = null!;
     public string Gender { get; private set; } = null!;
+    public string? Email { get; private set; }
     public DateTime DateOfBirth { get; private set; } = default!;
     public string MaritialState { get; private set; } = null!;
     public string Nationality { get; private set; } = null!;
@@ -30,24 +31,26 @@ public class EmployeeEntity : Aggregrate<Guid>
     public Designation EmployeeDesignation { get; set; }
 
 
-    public static EmployeeEntity Create(string Title,  string FirstName, string MiddleName,  string LastName,  string Initials, string Gender, DateTime DateOfBirth, string MaritialState,  string Nationality, DateTime JoinDate,  DateTime ResignDate, string ContactNumber,decimal BasicSalary)
+    public static EmployeeEntity Create(EmployeeEntity employee)
     {
         EmployeeEntity employeeEntity = new()
         {
             Id = Guid.NewGuid(),
-            Title =  Title,
-            FirstName = FirstName,
-            MiddleName =  MiddleName,
-            LastName = LastName,
-            Initials = Initials,
-            Gender = Gender,
-            DateOfBirth = DateOfBirth,
-            MaritialState = MaritialState,
-            Nationality = Nationality,
-            JoinDate = JoinDate,
-            ResignDate = ResignDate,
-            ContactNumber = ContactNumber,
-            BasicSalary = BasicSalary
+            Title =  employee.Title,
+            FirstName = employee.FirstName,
+            MiddleName =  employee.MiddleName,
+            LastName = employee.LastName,
+            Initials = employee.Initials,
+            Gender = employee.Gender,
+            DateOfBirth = employee.DateOfBirth,
+            MaritialState = employee.MaritialState,
+            Nationality = employee.Nationality,
+            JoinDate = employee.JoinDate,
+            ResignDate = employee.ResignDate,
+            ContactNumber = employee.ContactNumber,
+            BasicSalary = employee.BasicSalary,
+            Email = employee.Email,
+            DesignationId = employee.DesignationId
         };
         
         employeeEntity.AddDomainEvent(new EmployeeCreatedEvent(employeeEntity));
@@ -68,6 +71,7 @@ public class EmployeeEntity : Aggregrate<Guid>
         this.JoinDate = employeeEntity.JoinDate;
         this.ResignDate = employeeEntity.ResignDate;
         this.ContactNumber = employeeEntity.ContactNumber;
+        this.Email = employeeEntity.Email;
         this.BasicSalary = employeeEntity.BasicSalary;
         this.DesignationId = employeeEntity.DesignationId;
     }

@@ -21,6 +21,7 @@
           "Serilog.AspNetCore": "11.0.2-dev-02525",
           "Serilog.Sinks.Console": "6.1.3-dev-02525",
           "Shared.Contacts": "1.0.0",
+          "Shared.Messaging": "1.0.0",
           "StackExchange.Redis": "4.0.0-rc2"
         },
         "runtime": {
@@ -101,6 +102,40 @@
             "assemblyVersion": "10.1.0.0",
             "fileVersion": "10.1.0.0",
             "localPath": "Mapster.Core.dll"
+          }
+        }
+      },
+      "MassTransit/8.3.4": {
+        "dependencies": {
+          "MassTransit.Abstractions": "8.3.4"
+        },
+        "runtime": {
+          "lib/net9.0/MassTransit.dll": {
+            "assemblyVersion": "8.3.4.0",
+            "fileVersion": "8.3.4.0",
+            "localPath": "MassTransit.dll"
+          }
+        }
+      },
+      "MassTransit.Abstractions/8.3.4": {
+        "runtime": {
+          "lib/net9.0/MassTransit.Abstractions.dll": {
+            "assemblyVersion": "8.3.4.0",
+            "fileVersion": "8.3.4.0",
+            "localPath": "MassTransit.Abstractions.dll"
+          }
+        }
+      },
+      "MassTransit.RabbitMQ/8.3.4": {
+        "dependencies": {
+          "MassTransit": "8.3.4",
+          "RabbitMQ.Client": "7.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/MassTransit.RabbitMqTransport.dll": {
+            "assemblyVersion": "8.3.4.0",
+            "fileVersion": "8.3.4.0",
+            "localPath": "MassTransit.RabbitMqTransport.dll"
           }
         }
       },
@@ -830,6 +865,15 @@
           }
         }
       },
+      "RabbitMQ.Client/7.0.0": {
+        "runtime": {
+          "lib/net8.0/RabbitMQ.Client.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.0.0",
+            "localPath": "RabbitMQ.Client.dll"
+          }
+        }
+      },
       "RESPite/4.0.0-rc2": {
         "runtime": {
           "lib/net10.0/RESPite.dll": {
@@ -1104,6 +1148,18 @@
             "fileVersion": "1.0.0.0"
           }
         }
+      },
+      "Shared.Messaging/1.0.0": {
+        "dependencies": {
+          "MassTransit": "8.3.4",
+          "MassTransit.RabbitMQ": "8.3.4"
+        },
+        "runtime": {
+          "Shared.Messaging.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -1161,6 +1217,27 @@
       "sha512": "sha512-FNJi5VGPFj/ANJjiJ6Oxqnn5iGl6SAFnBwErBDdtuoS1M2w/YJIJpjjjxYnko0++8ptD6Zn9edeQV50Jqa2UMw==",
       "path": "mapster.core/10.1.0-pre04",
       "hashPath": "mapster.core.10.1.0-pre04.nupkg.sha512"
+    },
+    "MassTransit/8.3.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mj/1OG4wAkw7M/bSBPMOGSJUHDh6daqaXaGnIEvivyZvBxFeoTV95/CTeid6LWLydKmE6mexW/8dcallrqy+cg==",
+      "path": "masstransit/8.3.4",
+      "hashPath": "masstransit.8.3.4.nupkg.sha512"
+    },
+    "MassTransit.Abstractions/8.3.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0a7nxUzJIP6v2pQYQQ8RhQR+XFtFCxUR9dJJK7ewLONuxj26issAoJicppCJdXHGaBdxAMCvWvKulHjGpuJoeA==",
+      "path": "masstransit.abstractions/8.3.4",
+      "hashPath": "masstransit.abstractions.8.3.4.nupkg.sha512"
+    },
+    "MassTransit.RabbitMQ/8.3.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SZ9C/s4wPTbqRUwkzjzuyJ1ETZg+Izppr6YxdpSntgcDSED6DgBIDduly80qJ8/mg26BE2wETD8N1+LrnzD12A==",
+      "path": "masstransit.rabbitmq/8.3.4",
+      "hashPath": "masstransit.rabbitmq.8.3.4.nupkg.sha512"
     },
     "MediatR/15.0.0": {
       "type": "package",
@@ -1379,6 +1456,13 @@
       "path": "mono.texttemplating/3.0.0",
       "hashPath": "mono.texttemplating.3.0.0.nupkg.sha512"
     },
+    "RabbitMQ.Client/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8YJz22mOSMtkbIVuVSz2HbJwbpKwRoXQ1uqbczDUt1w1Ds8dxFs6dkV/oZ8AlTmkErZjtQelHv+oBu52ud00WA==",
+      "path": "rabbitmq.client/7.0.0",
+      "hashPath": "rabbitmq.client.7.0.0.nupkg.sha512"
+    },
     "RESPite/4.0.0-rc2": {
       "type": "package",
       "serviceable": true,
@@ -1541,6 +1625,11 @@
       "hashPath": "system.security.cryptography.protecteddata.9.0.21.nupkg.sha512"
     },
     "Shared.Contacts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Shared.Messaging/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

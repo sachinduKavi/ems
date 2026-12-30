@@ -4,6 +4,7 @@ using Microsoft.AspNetCore.Builder;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
+using Shared.Data.Interceptors;
 
 
 namespace Employee;
@@ -17,9 +18,11 @@ public static class EmployeeModule
         services.AddScoped<IEmployeeRepository, EmployeeRepository>();
         services.Decorate<IEmployeeRepository, CacheEmployeeRepositor>();
 
-        services.AddDbContext<EmployeeDbContext>(opt =>
+        services.AddScoped<DomainEventsInterceptor>();
+        services.AddDbContext<EmployeeDbContext>((sp, opt) =>
         {
             opt.UseSqlServer(connectionString);
+            opt.AddInterceptors(sp.GetRequiredService<DomainEventsInterceptor>());
         });
 
 

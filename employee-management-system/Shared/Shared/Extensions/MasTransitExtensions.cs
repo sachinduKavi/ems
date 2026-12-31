@@ -20,9 +20,14 @@ public static class MasTransitExtensions
             cfg.AddSagas(assemblies);
             cfg.AddActivities(assemblies);
             
-            cfg.UsingInMemory((context, cfg) =>
+            cfg.UsingRabbitMq((context, rabbit) =>
             {
-                cfg.ConfigureEndpoints(context);
+                rabbit.Host("localhost", "/", h =>
+                {
+                    h.Username("user");
+                    h.Password("user");
+                });
+                rabbit.ConfigureEndpoints(context);
             });
         });
         return services;

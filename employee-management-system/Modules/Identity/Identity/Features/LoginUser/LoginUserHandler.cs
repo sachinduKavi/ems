@@ -23,7 +23,7 @@ internal class LoginUserHandler(SignInManager<AppUser> signInManager, ITokenServ
 
         var user = await signInManager.UserManager
             .Users
-            .Where(usr => usr.UserName == command.User.UserName || command.User.Email == usr.Email)
+            .Where(usr => (usr.UserName == command.User.UserName || command.User.Email == usr.Email) && usr.IsActive)
             .AsNoTracking()
             .FirstOrDefaultAsync(cancellationToken);
         

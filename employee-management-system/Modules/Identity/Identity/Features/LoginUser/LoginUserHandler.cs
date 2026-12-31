@@ -5,13 +5,14 @@ using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Logging;
 using Shared.Contacts.CQRS;
+using StackExchange.Redis;
 
 namespace Identity.Features.LoginUser;
 
 public record LoginUserCommand(LoginUserDto User) : ICommand<LoginUserResult>;
 public record LoginUserResult(bool IsSuccess, string? Token);
 
-internal class LoginUserHandler(SignInManager<AppUser> signInManager, ITokenService tokenService, ILogger<LoginUserHandler> logger) : ICommandHandler<LoginUserCommand, LoginUserResult>
+internal class LoginUserHandler(SignInManager<AppUser> signInManager, ITokenService tokenService, ILogger<LoginUserHandler> logger, RoleManager<AppRole> roleManager) : ICommandHandler<LoginUserCommand, LoginUserResult>
 {
     public async Task<LoginUserResult> Handle(LoginUserCommand command, CancellationToken cancellationToken)
     {
@@ -23,6 +24,8 @@ internal class LoginUserHandler(SignInManager<AppUser> signInManager, ITokenServ
 
         var user = await signInManager.UserManager
             .Users
+            .Include(u => u.Roles)
+            .ThenInclude(ur => ur.Role)
             .Where(usr => (usr.UserName == command.User.UserName || command.User.Email == usr.Email) && usr.IsActive)
             .AsNoTracking()
             .FirstOrDefaultAsync(cancellationToken);
@@ -41,7 +44,7 @@ internal class LoginUserHandler(SignInManager<AppUser> signInManager, ITokenServ
             return new LoginUserResult(false, null);
         }
         
-        var token = tokenService.CreateJwt(user);
+        var token = tokenService.CreateJwt(user, user.Roles.Select(rl => rl.Role.Name).ToList());
         logger.LogInformation("User {UserId} logged in", user.Id);
         return new LoginUserResult(true,  token);
     }

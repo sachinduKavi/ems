@@ -10,19 +10,19 @@ services:
       - '1435:1433'
     volumes:
       - ems_sql_data:/var/opt/mssql
-    
+
   logging-server:
     image: datalust/seq:latest
     container_name: logging-container
     environment:
       ACCEPT_EULA: 'Y'
-      SEQ_PASSWORD: "seq_logging"
+      SEQ_PASSWORD: 'seq_logging'
     ports:
       - '80:80'
       - '5341:5341'
     volumes:
       - ems_seq_data:/data
-    
+
   redis-server:
     image: redis:8.8.6-trixie
     container_name: redis-container
@@ -30,7 +30,7 @@ services:
       - '6379:6379'
     volumes:
       - ems_redis_data:/usr/local/etc/redis
-    
+
   rabbitmq:
     image: rabbitmq:management-alpine
     container_name: rabbit-transit
@@ -43,10 +43,36 @@ services:
       - '5672:5672'
     volumes:
       - ems_rabbitmq_data:/var/lib/rabbitmq
+
+  ems-api:
+    image: ems-api:latest
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ems-api
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Production"
+    ports:
+      - '5171:5171'
+    volumes:
+      - ems_api_data:/app/data
+    env_file:
+      - Bootstrapper/API/.env
     
-    
+  ems-frontend:
+    image: ems-angular:latest
+    container_name: angular-frontend
+    build:
+      context: ../ems-frontend
+    ports:
+      - '4200:80'
+    volumes:
+      - ems_frontend_data:/app/data
+
 volumes:
   ems_sql_data:
   ems_seq_data:
   ems_redis_data:
   ems_rabbitmq_data:
+  ems_api_data:
+  ems_frontend_data:

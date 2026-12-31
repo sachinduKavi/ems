@@ -18,7 +18,7 @@ public class TokenService : ITokenService
         _jwtKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(_configuration["JWT:Key"]!));
     }
     
-    public string CreateJwt(AppUser user)
+    public string CreateJwt(AppUser user, List<string?> roles)
     {
         var userClaims = new List<Claim>
         {
@@ -26,6 +26,8 @@ public class TokenService : ITokenService
             new Claim("userName", user.UserName!),
             new Claim("email", user.Email!)
         };
+        
+        userClaims.AddRange(roles.Select(role => new Claim(ClaimTypes.Role, role)));
 
         var credentials = new SigningCredentials(_jwtKey, SecurityAlgorithms.HmacSha512Signature);
         var tokenDescriptor = new SecurityTokenDescriptor()

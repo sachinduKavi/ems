@@ -1,4 +1,5 @@
 ﻿using System.Collections.Concurrent;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.SignalR;
 using Microsoft.Extensions.Logging;
 using Notification.Contracts.Dtos;
@@ -31,6 +32,7 @@ public class MessageNotificationHub(ILogger<MessageNotificationHub> logger) : Hu
         await Clients.All.SendAsync("liveUserUpdater", CountLiveUsers());
     }
 
+    [Authorize(Policy = "PublisherPolicy")]
     public async Task PublishNotification(NotificationMessageDto message)
     {
         message.Title = message.Title?.Trim() ?? string.Empty;

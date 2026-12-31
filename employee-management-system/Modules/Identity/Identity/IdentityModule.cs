@@ -74,7 +74,9 @@ public static class IdentityModule
                 };
             });
 
-        services.AddAuthorization();
+        services.AddAuthorizationBuilder()
+            .AddPolicy("PublisherPolicy", policy => policy.RequireRole("Admin", "Manager", "HR Manager"))
+            .AddPolicy("AdminPolicy", policy => policy.RequireRole("Admin"));
 
         return services;
     }

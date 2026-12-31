@@ -27,6 +27,6 @@ public class CreateRoleEndpoint : ICarterModule
                 data: result.Success
                 ));
         })
-        .RequireAuthorization();
+        .RequireAuthorization("AdminPolicy");
     }
 }

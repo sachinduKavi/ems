@@ -15,13 +15,15 @@ internal class RefreshUserHandler(UserManager<AppUser> userManager, ITokenServic
     public async Task<RefreshUserResult> Handle(RefreshUserCommand command, CancellationToken cancellationToken)
     {
         var user = await userManager.Users
-            .Where(x => x.Id == command.UserId)
+            .Include(ur => ur.Roles)
+            .ThenInclude(ur => ur.Role)
+            .Where(x => x.Id == command.UserId && x.IsActive)
             .AsNoTracking()
             .FirstOrDefaultAsync(cancellationToken);
         if (user is null) 
-            throw new UnauthorizedAccessException("Unauthorized: User not found");
+            throw new UnauthorizedAccessException("Unauthorized: User not found or inactive");
 
-        var jwtToken = tokenService.CreateJwt(user);
+        var jwtToken = tokenService.CreateJwt(user,  user.Roles.Select(rl => rl.Role.Name).ToList());
         logger.LogInformation("Token refreshed for user {UserId}", user.Id);
 
         return new RefreshUserResult(true, jwtToken);

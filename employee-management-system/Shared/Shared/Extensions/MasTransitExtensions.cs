@@ -22,7 +22,8 @@ public static class MasTransitExtensions
             
             cfg.UsingRabbitMq((context, rabbit) =>
             {
-                rabbit.Host("localhost", "/", h =>
+                var host = context.GetRequiredService<IConfiguration>()["RabbitMQ:Host"] ?? "localhost";
+                rabbit.Host(host, "/", h =>
                 {
                     h.Username("user");
                     h.Password("user");
